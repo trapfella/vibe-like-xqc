@@ -1,0 +1,12 @@
+[package]
+name = "vibeguard"
+version = "0.1.0"
+edition = "2021"
+description = "Secret scanner for AI-built projects. Trapper Of The Year"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
